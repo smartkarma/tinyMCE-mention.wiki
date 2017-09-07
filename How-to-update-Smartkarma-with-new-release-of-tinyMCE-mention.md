@@ -1,0 +1,1 @@
+In sk-common folder, update `librariesRelease` version number
